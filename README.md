@@ -65,6 +65,33 @@ sepal_length,sepal_width,petal_length,petal_width,species
 Первоисточник — [UCI ML Repository, Iris](https://archive.ics.uci.edu/dataset/53/iris).
 Положить в свою рабочую папку как `data/iris.csv`.
 
+### `datasets/raw/wdbc.csv`
+
+Breast Cancer Wisconsin (Diagnostic), UCI: 569 строк × 32 колонки
+(идентификатор, диагноз и 30 числовых признаков).
+
+- `diagnosis`: `M` — злокачественная, `B` — доброкачественная
+- 212 злокачественных и 357 доброкачественных
+- 123 КБ, читается одной строкой в pandas
+
+Положить в рабочую папку как `data/wdbc.csv`.
+Используется в уроке 6.1.
+
+### `datasets/raw/leukemia.csv`
+
+Leukemia / Gehan: 42 пациента, две группы по 21.
+
+| Колонка | Значение |
+|---|---|
+| `time_weeks` | время ремиссии в неделях |
+| `event` | 1 — рецидив, 0 — цензурирование |
+| `group` | `6-MP` или `control` |
+| `sex` | пол |
+| `logWBC` | логарифм числа лейкоцитов |
+
+1 КБ. Положить в рабочую папку как `data/leukemia.csv`.
+Используется в уроке 6.1.
+
 ### ЭЭГ (урок 1.2)
 
 Скачивать и готовить данные не нужно: записи лежат в папке `data/`
@@ -88,6 +115,8 @@ ODC-By 1.0.
 | `prompts/iris.md` | 1.1, 1.4 — ирисы Фишера |
 | `prompts/eeg.md` | 1.2 — обработка ЭЭГ |
 | `prompts/install.md` | 1.3 — установка OpenCode |
+| `prompts/goal_classification.md` | 6.1 — цель по метрике классификации |
+| `prompts/goal_survival.md` | 6.1 — цель по анализу выживаемости |
 | `prompts/handoff.md` | передача задачи другому агенту |
 
 ---

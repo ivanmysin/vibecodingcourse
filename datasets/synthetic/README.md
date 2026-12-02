@@ -130,6 +130,10 @@ python make_batch_sessions.py --out /tmp/test --n 3 --duration 30
 pip install ratinabox numpy scipy matplotlib
 ```
 
+Точные версии, на которых данные проверены, — в
+[`requirements.txt`](requirements.txt): одинаковый `--seed` даёт одинаковые
+файлы только при тех же версиях `ratinabox` и `numpy`.
+
 `ratinabox` требует Python 3.7+ и подтягивает `numpy`, `scipy`, `matplotlib`,
-`shapely`. Генерация 20 сессий по 5 минут занимает несколько минут —
-поэтому данные и готовятся заранее.
+`shapely`. Генерация 20 сессий по 5 минут занимает около минуты — поэтому
+данные и готовятся заранее, до урока.

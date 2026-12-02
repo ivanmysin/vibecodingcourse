@@ -2,7 +2,7 @@
 
 Урок 6.1. Скопируйте целиком и вставьте в чат OpenCode.
 
-Перед этим положите `datasets/raw/wdbc.csv` в рабочую папку как `data/wdbc.csv`.
+Перед этим положите `datasets/wdbc.csv` в рабочую папку как `data/wdbc.csv`.
 
 ---
 

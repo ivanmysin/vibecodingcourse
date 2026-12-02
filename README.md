@@ -12,47 +12,54 @@
 
 ## Что где
 
-| Папка | Что внутри |
+| Папка / файл | Что внутри |
 |---|---|
-| `presentations/` | слайды 30 уроков в Markdown — смотреть прямо на GitHub |
-| `prompts/` | тексты запросов к агенту, чтобы копировать без опечаток |
-| `datasets/raw/` | небольшие датасеты, готовые к работе |
-| `datasets/links/` | карточки тяжёлых датасетов: первоисточник, структура, лицензия |
-| `handouts/` | раздатки: шпаргалки, чек-листы, памятки |
-| `handouts/opencode.jsonc` | пример конфигурации прав OpenCode |
+| [`presentations/`](presentations/) | слайды 30 уроков в Markdown — смотреть прямо на GitHub |
+| [`prompts/`](prompts/) | тексты запросов к агенту, чтобы копировать без опечаток |
+| [`datasets/`](datasets/) | небольшие датасеты, готовые к работе |
+| [`datasets/HEAVY_DATASETS.md`](datasets/HEAVY_DATASETS.md) | **все тяжёлые датасеты: где скачать, как проверить** |
+| [`datasets/synthetic/`](datasets/synthetic/) | скрипты, которые готовят данные для уроков 2.1 и 2.3 |
+| [`handouts/`](handouts/) | раздатки: шпаргалки, чек-листы, памятки |
+| [`.opencode/opencode.jsonc`](.opencode/opencode.jsonc) | пример конфига: как добавить своего провайдера модели |
 
 ---
 
 ## С чего начать
 
-1. **Посмотреть структуру курса** — `presentations/01_01_wow.md`
-2. **Прочитать, что нужно знать заранее** — `handouts/prerequisites.md`
-3. **Проверить, что у вас есть** — `prompts/install.md`
+1. **Посмотреть структуру курса** — [presentations/01_01_wow.md](presentations/01_01_wow.md)
+2. **Прочитать, что нужно знать заранее** — [handouts/prerequisites.md](handouts/prerequisites.md)
+3. **Проверить, что у вас есть** — [prompts/install.md](prompts/install.md)
 
 ---
 
 ## Презентации
 
-Все 30 уроков — в `presentations/`. Файлы открываются на GitHub
-как обычная разметка: заголовки, списки, таблицы, блоки кода.
+Все 30 уроков — в папке [`presentations/`](presentations/). Файлы
+открываются на GitHub как обычная разметка: заголовки, списки, таблицы,
+блоки кода.
 
 Слайды разделены горизонтальной линией `---`; на GitHub она выглядит
 как разделитель между смысловыми блоками — это нормально.
 
-| Модуль | Уроки |
-|---|---|
-| 1. Знакомство с OpenCode | 1.1 – 1.5 |
-| 2. Базовые сценарии | 2.1 – 2.6 |
-| 3. Git | 3.1 – 3.4 |
-| 4. Компоненты агента | 4.1 – 4.7 |
-| 5. Большой проект | 5.1 – 5.4 |
-| 6. Поиск и работа с литературой | 6.1 – 6.4 |
+| Модуль | Уроки | Файлы |
+|---|---|---|
+| 1. Знакомство с OpenCode | 1.1 – 1.5 | [1.1](presentations/01_01_wow.md) · [1.2](presentations/01_02_eeg.md) · [1.3](presentations/01_03_install.md) · [1.4](presentations/01_04_connect.md) · [1.5](presentations/01_05_security.md) |
+| 2. Базовые сценарии | 2.1 – 2.6 | [2.1](presentations/02_01_reproduce.md) · [2.2](presentations/02_02_visualize.md) · [2.3](presentations/02_03_logging.md) · [2.4](presentations/02_04_reports.md) · [2.5](presentations/02_05_posters.md) · [2.6](presentations/02_06_check.md) |
+| 3. Git | 3.1 – 3.4 | [3.1](presentations/03_01_why.md) · [3.2](presentations/03_02_cycle.md) · [3.3](presentations/03_03_branches.md) · [3.4](presentations/03_04_requirements.md) |
+| 4. Компоненты агента | 4.1 – 4.7 | [4.1](presentations/04_01_prompt.md) · [4.2](presentations/04_02_agents.md) · [4.3](presentations/04_03_system_prompt.md) · [4.4](presentations/04_04_tools.md) · [4.5](presentations/04_05_skills.md) · [4.6](presentations/04_06_context.md) · [4.7](presentations/04_07_custom_agents.md) |
+| 5. Большой проект | 5.1 – 5.4 | [5.1](presentations/05_01_spec.md) · [5.2](presentations/05_02_tests.md) · [5.3](presentations/05_03_prepare.md) · [5.4](presentations/05_04_publish.md) |
+| 6. Поиск и работа с литературой | 6.1 – 6.4 | [6.1](presentations/06_01_goal.md) · [6.2](presentations/06_02_zotero.md) · [6.3](presentations/06_03_pubmed.md) · [6.4](presentations/06_04_deepsearch.md) |
 
 ---
 
 ## Датасеты
 
-### `datasets/raw/iris.csv`
+### Небольшие — уже в репозитории
+
+Их не нужно скачивать: скопируйте файл из папки
+[`datasets/`](datasets/) в свою рабочую папку.
+
+#### [iris.csv](datasets/iris.csv)
 
 Ирисы Фишера: 150 строк × 5 колонок.
 
@@ -63,9 +70,10 @@ sepal_length,sepal_width,petal_length,petal_width,species
 
 Три вида по 50 цветков: `setosa`, `versicolor`, `virginica`.
 Первоисточник — [UCI ML Repository, Iris](https://archive.ics.uci.edu/dataset/53/iris).
-Положить в свою рабочую папку как `data/iris.csv`.
+Используется в уроках 1.1 и 1.4; положить в рабочую папку как
+`data/iris.csv`.
 
-### `datasets/raw/wdbc.csv`
+#### [wdbc.csv](datasets/wdbc.csv)
 
 Breast Cancer Wisconsin (Diagnostic), UCI: 569 строк × 32 колонки
 (идентификатор, диагноз и 30 числовых признаков).
@@ -74,10 +82,9 @@ Breast Cancer Wisconsin (Diagnostic), UCI: 569 строк × 32 колонки
 - 212 злокачественных и 357 доброкачественных
 - 123 КБ, читается одной строкой в pandas
 
-Положить в рабочую папку как `data/wdbc.csv`.
-Используется в уроке 6.1.
+Положить в рабочую папку как `data/wdbc.csv`. Используется в уроке 6.1.
 
-### `datasets/raw/leukemia.csv`
+#### [leukemia.csv](datasets/leukemia.csv)
 
 Leukemia / Gehan: 42 пациента, две группы по 21.
 
@@ -92,39 +99,63 @@ Leukemia / Gehan: 42 пациента, две группы по 21.
 1 КБ. Положить в рабочую папку как `data/leukemia.csv`.
 Используется в уроке 6.1.
 
-### ЭЭГ (урок 1.2)
+### Тяжёлые — скачать по ссылке
 
-Скачивать и готовить данные не нужно: записи лежат в папке `data/`
-рабочего проекта вместе с описанием датасета — `data/Description.md`.
-Именно этот файл открывает агент по промпту из урока.
+Все ссылки, контрольные суммы и лицензии — в одном файле:
+**[datasets/HEAVY_DATASETS.md](datasets/HEAVY_DATASETS.md)**
 
-В git записи не попадают — они тяжёлые (единицы гигабайт). Для чтения
-на GitHub есть карточка `datasets/links/eegmmidb.md`: структура
-датасета, условия записи, лицензия и цитирование.
+Там же — ЭЭГ для урока 1.2 (PhysioNet, ≈ 6 МБ на три файла): что скачать,
+куда положить, как проверить SHA-256 и как цитировать.
 
-Первоисточник — [PhysioNet, EEG Motor Movement/Imagery
-Dataset](https://physionet.org/content/eegmmidb/1.0.0/), лицензия
-ODC-By 1.0.
+В git тяжёлые файлы не попадают.
+
+### Синтетические — сгенерировать скриптом
+
+Данные для уроков 2.1 и 2.3 создаются скриптами из
+[`datasets/synthetic/`](datasets/synthetic/). Генерация делается один раз
+**до урока**, а не агентом во время демонстрации.
+
+Почему: скрипты детерминированы, и у всех слушателей получаются одни и те
+же файлы. Иначе сверять результаты будет не с чем.
+
+Инструкции и команды запуска — в
+[datasets/synthetic/README.md](datasets/synthetic/README.md).
 
 ---
 
 ## Промпты
 
-| Файл | Урок |
-|---|---|
-| `prompts/iris.md` | 1.1, 1.4 — ирисы Фишера |
-| `prompts/eeg.md` | 1.2 — обработка ЭЭГ |
-| `prompts/install.md` | 1.3 — установка OpenCode |
-| `prompts/goal_classification.md` | 6.1 — цель по метрике классификации |
-| `prompts/goal_survival.md` | 6.1 — цель по анализу выживаемости |
-| `prompts/handoff.md` | передача задачи другому агенту |
+| Файл | Урок | О чём |
+|---|---|---|
+| [prompts/iris.md](prompts/iris.md) | 1.1, 1.4 | ирисы Фишера |
+| [prompts/eeg.md](prompts/eeg.md) | 1.2 | обработка ЭЭГ |
+| [prompts/install.md](prompts/install.md) | 1.3 | установка OpenCode |
+| [prompts/provider.md](prompts/provider.md) | 1.4 | добавить своего провайдера через конфиг |
+| [prompts/goal_classification.md](prompts/goal_classification.md) | 6.1 | цель по метрике классификации |
+| [prompts/goal_survival.md](prompts/goal_survival.md) | 6.1 | цель по анализу выживаемости |
+| [prompts/handoff.md](prompts/handoff.md) | — | передача задачи другому агенту |
 
 ---
 
 ## Конфигурация OpenCode
 
-`handouts/opencode.jsonc` — пример прав: запись в сырые данные запрещена,
-удаление и перемещение файлов требуют подтверждения.
+### Провайдер модели
+
+[`.opencode/opencode.jsonc`](.opencode/opencode.jsonc) — образец того, как
+добавить провайдера, которого нет в каталоге OpenCode (урок 1.4).
+
+Файл подробно прокомментирован: что означает каждое поле и откуда брать
+значения. Провайдер в нём закомментирован, чтобы файл работал сразу после
+копирования. Ключ в файл не пишется — только имя переменной окружения.
+
+Готовый промпт, чтобы агент написал такой конфиг сам, —
+[prompts/provider.md](prompts/provider.md).
+
+### Права агента
+
+[handouts/opencode.jsonc](handouts/opencode.jsonc) — пример прав: запись
+в сырые данные запрещена, удаление и перемещение файлов требуют
+подтверждения (урок 1.5).
 
 Важно: правило по образцу защищает от **случайного** удаления.
 Против намеренного обхода (`find -delete`, `python -c "os.remove(...)"`)
@@ -132,7 +163,21 @@ ODC-By 1.0.
 
 ---
 
+## Раздатки
+
+| Файл | О чём |
+|---|---|
+| [handouts/prerequisites.md](handouts/prerequisites.md) | что нужно знать до начала + шпаргалка по терминам |
+| [handouts/STUDENT_PLEDGE.md](handouts/STUDENT_PLEDGE.md) | памятка «что я не делаю» |
+| [handouts/role_card.md](handouts/role_card.md) | карточка роли в мультиагентной работе |
+| [handouts/multiagent_checklist.md](handouts/multiagent_checklist.md) | чек-лист мультиагентной работы |
+| [handouts/evidence_ladder.md](handouts/evidence_ladder.md) | лестница доказательств |
+| [handouts/spec_checklist.md](handouts/spec_checklist.md) | чек-лист спецификации проекта |
+
+---
+
 ## Лицензии
 
-Материалы курса — см. `LICENSE`. Датасеты сохраняют лицензии
-первоисточников, они указаны в карточках `datasets/links/`.
+Материалы курса — см. [LICENSE](LICENSE). Датасеты сохраняют лицензии
+первоисточников; они указаны в
+[datasets/HEAVY_DATASETS.md](datasets/HEAVY_DATASETS.md).

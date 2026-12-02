@@ -2,7 +2,7 @@
 
 Урок 6.1. Скопируйте целиком и вставьте в чат OpenCode.
 
-Перед этим положите `datasets/raw/leukemia.csv` в рабочую папку как
+Перед этим положите `datasets/leukemia.csv` в рабочую папку как
 `data/leukemia.csv`.
 
 ---

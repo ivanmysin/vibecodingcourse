@@ -21,6 +21,7 @@
 | [`datasets/synthetic/`](datasets/synthetic/) | скрипты, которые готовят данные для уроков 2.1 и 2.3 |
 | [`handouts/`](handouts/) | раздатки: шпаргалки, чек-листы, памятки |
 | [`.opencode/opencode.jsonc`](.opencode/opencode.jsonc) | пример конфига: как добавить своего провайдера модели |
+| [`.opencode/agents/`](.opencode/agents/) | готовые агенты из урока 4.7: координатор, воркер, ревьювер |
 
 ---
 

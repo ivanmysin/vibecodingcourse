@@ -128,9 +128,13 @@ Leukemia / Gehan: 42 пациента, две группы по 21.
 | Файл | Урок | О чём |
 |---|---|---|
 | [prompts/iris.md](prompts/iris.md) | 1.1, 1.4 | ирисы Фишера |
-| [prompts/eeg.md](prompts/eeg.md) | 1.2 | обработка ЭЭГ |
+| [prompts/eeg.md](prompts/eeg.md) | 1.2 | мини-пайплайн по ЭЭГ: 8 шагов, отчёт с числами |
 | [prompts/install.md](prompts/install.md) | 1.3 | установка OpenCode |
 | [prompts/provider.md](prompts/provider.md) | 1.4 | добавить своего провайдера через конфиг |
+| [prompts/foreign_code.md](prompts/foreign_code.md) | 2.2 | разведка чужого репозитория и перенос метода на Python |
+| [prompts/logging.md](prompts/logging.md) | 2.3 | логирование: короткий и подробный запрос |
+| [prompts/supplementary.md](prompts/supplementary.md) | 2.4 | статья: вёрстка, библиография, supplementary, редактура |
+| [prompts/journal_club.md](prompts/journal_club.md) | 2.5 | статья → доклад для журнального клуба |
 | [prompts/goal_classification.md](prompts/goal_classification.md) | 6.1 | цель по метрике классификации |
 | [prompts/goal_survival.md](prompts/goal_survival.md) | 6.1 | цель по анализу выживаемости |
 | [prompts/handoff.md](prompts/handoff.md) | — | передача задачи другому агенту |

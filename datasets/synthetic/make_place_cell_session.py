@@ -72,7 +72,12 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     p.add_argument("--dt", type=float, default=0.05, help="шаг времени, секунды (0.05 = 20 Гц)")
     p.add_argument("--centre-x", type=float, default=0.65, help="центр поля, метры (0..1)")
     p.add_argument("--centre-y", type=float, default=0.65, help="центр поля, метры (0..1)")
-    p.add_argument("--width", type=float, default=0.35, help="радиус поля (sigma), метры")
+    p.add_argument(
+        "--width",
+        type=float,
+        default=0.15,
+        help="sigma поля места, метры (у реальных клеток ~0.1–0.2 м)",
+    )
     p.add_argument("--max-fr", type=float, default=20.0, help="максимальная частота, Гц")
     p.add_argument("--speed", type=float, default=0.12, help="средняя скорость, м/с")
     return p.parse_args(argv)

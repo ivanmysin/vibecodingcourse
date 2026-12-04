@@ -124,7 +124,7 @@ def session_params(index: int, base_seed: int) -> dict:
         "seed": base_seed + index,
         "centre_x": round(float(rng.uniform(0.2, 0.8)), 2),
         "centre_y": round(float(rng.uniform(0.2, 0.8)), 2),
-        "width": round(float(rng.uniform(0.28, 0.38)), 2),
+        "width": round(float(rng.uniform(0.12, 0.18)), 2),
         "max_fr": round(float(rng.uniform(15.0, 25.0)), 1),
     }
 

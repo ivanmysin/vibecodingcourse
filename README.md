@@ -132,6 +132,7 @@ Leukemia / Gehan: 42 пациента, две группы по 21.
 | [prompts/eeg.md](prompts/eeg.md) | 1.2 | мини-пайплайн по ЭЭГ: 8 шагов, отчёт с числами |
 | [prompts/install.md](prompts/install.md) | 1.3 | установка OpenCode |
 | [prompts/provider.md](prompts/provider.md) | 1.4 | добавить своего провайдера через конфиг |
+| [prompts/place_cell.md](prompts/place_cell.md) | 2.1 | метод из статьи: карта активации и сверка с истиной |
 | [prompts/foreign_code.md](prompts/foreign_code.md) | 2.2 | разведка чужого репозитория и перенос метода на Python |
 | [prompts/logging.md](prompts/logging.md) | 2.3 | логирование: короткий и подробный запрос |
 | [prompts/supplementary.md](prompts/supplementary.md) | 2.4 | статья: вёрстка, библиография, supplementary, редактура |

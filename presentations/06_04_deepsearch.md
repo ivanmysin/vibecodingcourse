@@ -101,8 +101,7 @@
 
 1. **[antongulin/opencode-skill-creator](https://github.com/antongulin/opencode-skill-creator)** —
    плагин для создания навыков: валидация `SKILL.md`, eval-наборы
-   («должен сработать / не должен»), измерение точности срабатывания
-   описания, оптимизация через train/test-сплит.
+   («должен сработать / не должен»), оптимизация через train/test-сплит.
 
 2. Память между сессиями:
    **[tickernelz/opencode-mem](https://github.com/tickernelz/opencode-mem)**

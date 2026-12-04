@@ -159,6 +159,16 @@ Leukemia / Gehan: 42 пациента, две группы по 21.
 Готовый промпт, чтобы агент написал такой конфиг сам, —
 [prompts/provider.md](prompts/provider.md).
 
+### Git
+
+Инструмент модуля 3 — [Gitnuro](https://gitnuro.com/): бесплатный
+графический клиент Git для Windows, macOS и Linux, без терминала.
+Linux-сборка идёт одним `.jar` и требует установленной Java.
+
+Запасные шаблоны: [handouts/gitignore_template.txt](handouts/gitignore_template.txt),
+[handouts/readme_template.md](handouts/readme_template.md),
+[handouts/LICENSE_MIT.txt](handouts/LICENSE_MIT.txt).
+
 ### Права агента
 
 [handouts/opencode.jsonc](handouts/opencode.jsonc) — пример прав: запись
@@ -181,6 +191,9 @@ Leukemia / Gehan: 42 пациента, две группы по 21.
 | [handouts/multiagent_checklist.md](handouts/multiagent_checklist.md) | чек-лист мультиагентной работы |
 | [handouts/evidence_ladder.md](handouts/evidence_ladder.md) | лестница доказательств |
 | [handouts/spec_checklist.md](handouts/spec_checklist.md) | чек-лист спецификации проекта |
+| [handouts/readme_template.md](handouts/readme_template.md) | шаблон README для научного проекта (3.4) |
+| [handouts/gitignore_template.txt](handouts/gitignore_template.txt) | запасной `.gitignore` для Python-проекта (3.1) |
+| [handouts/LICENSE_MIT.txt](handouts/LICENSE_MIT.txt) | шаблон MIT-лицензии (3.4) |
 
 ---
 

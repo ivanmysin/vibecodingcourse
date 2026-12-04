@@ -25,7 +25,7 @@
 - задача маленькая: один агент быстрее и дешевле
 - работа сильно связана: нужны постоянные промежуточные решения
 - все правят одни и те же файлы
-- нужно видеть процесс, а не только результат
+- нужно видеть процесс, не только результат
 - команда нужна «для солидности»
 
 ---
@@ -79,8 +79,7 @@
 | запускать команды | да | нет |
 | звать субагентов | любых | **только worker и reviewer** |
 
-Ограничение прав и делает его координатором,
-а не «умным агентом».
+Координатором его делает ограничение прав. «Ум» тут ни при чём.
 
 ---
 
@@ -88,8 +87,8 @@
 
 | | coordinator | worker | reviewer |
 |---|---|---|---|
-| `edit` | только `plan.md` | `scripts/`, `reports/` | **deny** |
-| `shell` | deny | allow | **deny** |
+| `edit` | `plan.md`, `reports/plan.md` | `scripts/`, `reports/`, `figures/` | **deny** |
+| `shell` | deny | allow (`rm` — ask, `sudo` — deny) | **deny** |
 | `subagent` | только worker, reviewer | deny | deny |
 | чтение | всё | всё | всё |
 
@@ -126,6 +125,9 @@ permissions:
     effect: deny
   - action: edit
     resource: "plan.md"
+    effect: allow
+  - action: edit
+    resource: "reports/plan.md"
     effect: allow
   - action: subagent
     resource: "*"
@@ -169,6 +171,12 @@ permissions:
     resource: "scripts/**"
     effect: allow
   - action: edit
+    resource: "reports/**"
+    effect: allow
+  - action: edit
+    resource: "figures/**"
+    effect: allow
+  - action: edit
     resource: "data/**"
     effect: deny
   - action: shell
@@ -177,6 +185,9 @@ permissions:
   - action: shell
     resource: "rm *"
     effect: ask
+  - action: shell
+    resource: "sudo *"
+    effect: deny
 ```
 
 Воркер делает **один шаг** плана. Не расширяет задачу,
@@ -290,7 +301,7 @@ opencode debug agents
 
 ## Итог урока
 
-- Команда нужна под **названную причину**, а не «для солидности»
+- Команда нужна под **названную причину**. «Для солидности» не считается
 - Три роли: координатор (план), воркер (исполнение),
   ревьювер (независимая проверка)
 - Роль задаётся **правами**: координатор не правит файлы,

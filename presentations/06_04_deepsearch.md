@@ -79,17 +79,18 @@
 ## Самоулучшающиеся агенты
 
 Есть агенты, которые анализируют ход вашей работы с ними: удачные
-решения превращаются в навыки. Известные примеры — Hermes
-(`NousResearch/hermes-agent`) и OpenClaw.
+решения превращаются в навыки. Известные примеры —
+[Hermes](https://github.com/NousResearch/hermes-agent) и
+[OpenClaw](https://github.com/openclaw/openclaw).
 
-В OpenCode это делают плагины (названия проверены по GitHub):
+В OpenCode это делают плагины (репозитории на GitHub):
 
-- **`ericmjl/agent-autolearn`** — движок самоулучшения: учится
-  на разговорах, ловит исправления и правки, предлагает обновить
-  память или навык.
-- **`lufox-digital/retro-skill`** — ретроспектива в конце сессии:
-  находит трение, фиксы и исправления и предлагает, куда записать
-  знание — в навык, `AGENTS.md` или память.
+- **[ericmjl/agent-autolearn](https://github.com/ericmjl/agent-autolearn)** —
+  движок самоулучшения: учится на разговорах, ловит исправления
+  и правки, предлагает обновить память или навык.
+- **[lufox-digital/retro-skill](https://github.com/lufox-digital/retro-skill)** —
+  ретроспектива в конце сессии: находит трение, фиксы и исправления
+  и предлагает, куда записать знание — в навык, `AGENTS.md` или память.
 
 Такие плагины стоит читать перед подключением: они правят ваши
 файлы, а это права и доверие.
@@ -98,15 +99,18 @@
 
 ## Ещё полезные инструменты для развития агента и обобщения опыта
 
-1. **`antongulin/opencode-skill-creator`** — плагин для создания
-   навыков: валидация `SKILL.md`, eval-наборы («должен сработать /
-   не должен»), измерение точности срабатывания описания,
-   оптимизация через train/test-сплит.
+1. **[antongulin/opencode-skill-creator](https://github.com/antongulin/opencode-skill-creator)** —
+   плагин для создания навыков: валидация `SKILL.md`, eval-наборы
+   («должен сработать / не должен»), измерение точности срабатывания
+   описания, оптимизация через train/test-сплит.
 
-2. Память между сессиями: **`tickernelz/opencode-mem`** (локальная
-   векторная база), **`joshuadavidthomas/opencode-agent-memory`**
-   (блоки памяти в духе Letta), **Mem0** — как отдельный
-   слой памяти, не привязанный к OpenCode.
+2. Память между сессиями:
+   **[tickernelz/opencode-mem](https://github.com/tickernelz/opencode-mem)**
+   (локальная векторная база),
+   **[joshuadavidthomas/opencode-agent-memory](https://github.com/joshuadavidthomas/opencode-agent-memory)**
+   — блоки памяти, которые агент может редактировать,
+   **[Mem0](https://github.com/mem0ai/mem0)** — отдельный слой памяти,
+   не привязанный к OpenCode.
 
 ---
 

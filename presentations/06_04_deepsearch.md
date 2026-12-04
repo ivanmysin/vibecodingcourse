@@ -80,8 +80,7 @@
 
 Есть агенты, которые анализируют ход вашей работы с ними: удачные
 решения превращаются в навыки. Известные примеры —
-[Hermes](https://github.com/NousResearch/hermes-agent) и
-[OpenClaw](https://github.com/openclaw/openclaw).
+[Hermes](https://github.com/NousResearch/hermes-agent) и [OpenClaw](https://github.com/openclaw/openclaw).
 
 В OpenCode это делают плагины (репозитории на GitHub):
 

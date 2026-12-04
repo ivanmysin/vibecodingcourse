@@ -72,7 +72,7 @@ API, которого уже нет («галлюцинации про стар�
 
 ## Подключаем Context7 в OpenCode 2
 
-В OpenCode 2 у Context7 есть **remote** MCP-сервер, поэтому npx не обязателен:
+У Context7 есть **remote** MCP-сервер, поэтому npx не обязателен:
 
 ```
 opencode mcp add context7 --url https://mcp.context7.com/mcp

@@ -139,6 +139,7 @@ Leukemia / Gehan: 42 пациента, две группы по 21.
 | [prompts/goal_classification.md](prompts/goal_classification.md) | 6.1 | цель по метрике классификации |
 | [prompts/goal_survival.md](prompts/goal_survival.md) | 6.1 | цель по анализу выживаемости |
 | [prompts/search_strategy.md](prompts/search_strategy.md) | 6.3 | многошаговая стратегия поиска в PubMed |
+| [prompts/meta_config.md](prompts/meta_config.md) | 6.4 | мета-конфигурирование: агент собирает себе инструменты |
 | [prompts/handoff.md](prompts/handoff.md) | — | передача задачи другому агенту |
 
 ---

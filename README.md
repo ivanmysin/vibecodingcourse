@@ -194,6 +194,9 @@ Linux-сборка идёт одним `.jar` и требует установл
 | [handouts/readme_template.md](handouts/readme_template.md) | шаблон README для научного проекта (3.4) |
 | [handouts/gitignore_template.txt](handouts/gitignore_template.txt) | запасной `.gitignore` для Python-проекта (3.1) |
 | [handouts/LICENSE_MIT.txt](handouts/LICENSE_MIT.txt) | шаблон MIT-лицензии (3.4) |
+| [handouts/prompts_template.md](handouts/prompts_template.md) | шаблон промпта из восьми пунктов (4.1) |
+| [handouts/skills_template/run-stats/](handouts/skills_template/run-stats/) | запасной skill описательной статистики (4.5) |
+| [handouts/skills_template/debug-pvalue/](handouts/skills_template/debug-pvalue/) | запасной skill-ранбук для отладки p-value (4.5) |
 
 ---
 

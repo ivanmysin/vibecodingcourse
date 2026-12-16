@@ -87,6 +87,8 @@ opencode mcp add context7 --url https://mcp.context7.com/mcp
 итоговый фрагмент `mcp.servers` из `opencode.jsonc`.
 ```
 
+Полный текст — `prompts/mcp.md` в материалах курса.
+
 ---
 
 ## Где это лежит в конфиге

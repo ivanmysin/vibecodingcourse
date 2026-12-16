@@ -137,6 +137,7 @@ Leukemia / Gehan: 42 пациента, две группы по 21.
 | [prompts/logging.md](prompts/logging.md) | 2.3 | логирование: короткий и подробный запрос |
 | [prompts/supplementary.md](prompts/supplementary.md) | 2.4 | статья: вёрстка, библиография, supplementary, редактура |
 | [prompts/journal_club.md](prompts/journal_club.md) | 2.5 | статья → доклад для журнального клуба |
+| [prompts/mcp.md](prompts/mcp.md) | 4.4 | MCP-сервер с mcpservers.org: пример — Context7 |
 | [prompts/goal_classification.md](prompts/goal_classification.md) | 6.1 | цель по метрике классификации |
 | [prompts/goal_survival.md](prompts/goal_survival.md) | 6.1 | цель по анализу выживаемости |
 | [prompts/search_strategy.md](prompts/search_strategy.md) | 6.3 | многошаговая стратегия поиска в PubMed |
